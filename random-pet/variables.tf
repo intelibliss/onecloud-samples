@@ -7,7 +7,7 @@ variable "prefix" {
 variable "name_length" {
   description = "Number of words in the generated name"
   type        = number
-  default     = 2
+  default     = 4
 }
 
 variable "environment" {
